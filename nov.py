@@ -1,1 +1,2 @@
-print('HALLO")
+print("HALLO")
+print("ZDRAVO")
